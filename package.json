@@ -1,0 +1,41 @@
+{
+  "name": "qrvault-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency 14-day ransom-QR trap detector, homoglyph URL auditor, WCAG/polarity pre-press verifier, EC Level H logo occlusion calculator, and permanent ISO/IEC 18004 vector SVG + 300-DPI A4 print studio MCP server & GitHub Action.",
+  "type": "module",
+  "license": "MIT",
+  "author": "z121245017-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/z121245017-ai/qrvault-mcp.git"
+  },
+  "homepage": "https://github.com/z121245017-ai/qrvault-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/z121245017-ai/qrvault-mcp/issues"
+  },
+  "bin": {
+    "qrvault-mcp": "./bin/qrvault-mcp.mjs",
+    "qrvault-action": "./bin/github-action.mjs"
+  },
+  "main": "./src/mcpServer.mjs",
+  "scripts": {
+    "start": "node ./bin/qrvault-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "qrcode",
+    "iso-18004",
+    "svg",
+    "quishing",
+    "security",
+    "print",
+    "wcag",
+    "reed-solomon",
+    "github-actions"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

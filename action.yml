@@ -1,0 +1,45 @@
+name: 'QrVault 14-Day Ransom-QR, Homoglyph & Pre-Press CI Gate'
+description: 'Scan docs, CSV sticker sheets, HTML, and configs for expiring dynamic-QR trap hosts (qrco.de, scanova.io), shorteners, and xn-- homoglyphs.'
+author: 'z121245017-ai'
+
+branding:
+  icon: 'grid'
+  color: 'green'
+
+inputs:
+  paths:
+    description: 'Comma-, space-, or newline-separated files or directories scanned for QR URLs and CSV print sticker entries.'
+    required: false
+    default: '.'
+  fail-on-ransom:
+    description: 'When true (default), fails the CI gate if any scanned file references an expiring dynamic-QR SaaS redirect domain.'
+    required: false
+    default: 'true'
+  fail-on-shorteners:
+    description: 'When true, fails the CI gate if any scanned file references an opaque third-party link shortener (bit.ly, tinyurl.com, etc.).'
+    required: false
+    default: 'false'
+  fail-on-homoglyphs:
+    description: 'When true (default), fails the CI gate if any scanned URL contains punycode xn-- lookalike labels or mixed-script confusables.'
+    required: false
+    default: 'true'
+  ignore:
+    description: 'Comma-separated directory names skipped during workspace discovery.'
+    required: false
+    default: 'node_modules,.git,dist,build,coverage,vendor,test,tests'
+
+outputs:
+  scanned-files:
+    description: 'Total count of text, Markdown, HTML, JSON, YAML, and CSV files scanned.'
+  ransom-traps:
+    description: 'Total count of expiring 14-day dynamic-QR SaaS redirect URLs detected.'
+  shortener-links:
+    description: 'Total count of third-party link-shortener URLs detected.'
+  homoglyph-links:
+    description: 'Total count of punycode xn-- or mixed-script confusable URLs detected.'
+  passed:
+    description: 'Boolean string ("true" or "false") indicating whether all scanned files passed the CI gate.'
+
+runs:
+  using: 'node20'
+  main: 'bin/github-action.mjs'
