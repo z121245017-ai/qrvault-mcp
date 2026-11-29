@@ -3,6 +3,10 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/z121245017-ai/qrvault-mcp/badge)](https://glama.ai/mcp/servers/z121245017-ai/qrvault-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
+> - **Live Browser Sandbox (Zero Install, Zero Upload)**: **[https://z121245017-ai.github.io/try/#qrvault](https://z121245017-ai.github.io/try/#qrvault)** · Full 6-tool workbench: **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)** (`connect-src 'none'`).
+> - **Open-Core Edition Split**: This MIT repo provides the full local CLI, `stdio` MCP server, and `@v1` GitHub Action; **QrVault Pro** adds batch CSV-to-SVG/300-DPI PNG archive export, A4 multi-label print sheets, and an air-gapped single-file HTML studio.
+> - **Self-Serve Commercial Checkout**: Unlock **QrVault Pro (`$6.90`)** or the **8-in-1 Offline Developer Suite (`$29.00`)** via Base `USDC` / BSC `USDT` at **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)**.
+
 Zero-dependency **14-Day Ransom-QR Trap Detector**, **Quishing / Homoglyph URL Auditor**, **Pre-Press WCAG & Polarity Verifier**, and **Permanent ISO/IEC 18004 Vector SVG + 300-DPI A4 Print Sheet Compiler** exposed as a **Model Context Protocol (`MCP`) stdio server**, **CLI**, and **GitHub Action (`@v1`)**.
 
 `qrvault-mcp` compiles static QR matrices directly from `GF(256)` Reed-Solomon math (`Versions 1–20`, `EC Levels L / M / Q / H`, all `8` masks) with zero external API calls:
